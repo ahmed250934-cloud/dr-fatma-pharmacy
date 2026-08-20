@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>صيدلية د. فاطمة</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #eceef0;
+    margin: 0;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: center;
+  }
+  .card {
+    background: #d8dade;
+    width: 100%;
+    max-width: 380px;
+    border-radius: 24px;
+    box-shadow: 0 10px 30px rgba(13,59,102,0.15);
+    padding: 36px 28px 30px;
+    text-align: center;
+  }
+  .logo {
+    max-width: 200px;
+    max-height: 200px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    margin-bottom: 18px;
+  }
+  .pharmacy-name {
+    color: #0d3b66;
+    font-size: 20px;
+    font-weight: 700;
+    margin: 0 0 2px;
+  }
+  .slogan {
+    color: #c9a227;
+    font-size: 13px;
+    margin: 0 0 24px;
+    font-weight: 600;
+  }
+  .divider {
+    border: none;
+    border-top: 1px solid #b9bcc2;
+    margin: 20px 0;
+  }
+  .contact-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  .contact-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    background: #eef0f2;
+    border-radius: 12px;
+    padding: 12px 16px;
+    text-decoration: none;
+    transition: transform .15s ease;
+  }
+  .contact-row:active { transform: scale(0.98); }
+  .icon-circle {
+    width: 32px;
+    height: 32px;
+    min-width: 32px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .wa-circle { background: #25D366; }
+  .phone-circle { background: #0d3b66; }
+  .pin-circle { background: #EA4335; }
+  .contact-text {
+    color: #0d3b66;
+    font-size: 16px;
+    font-weight: 700;
+    direction: ltr;
+    flex-grow: 1;
+    text-align: right;
+  }
+  .contact-label {
+    font-size: 11px;
+    color: #6b7280;
+    font-weight: 500;
+    display: block;
+    margin-bottom: 1px;
+  }
+  .address-block {
+    margin-top: 18px;
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    background: #eef0f2;
+    border-radius: 12px;
+    padding: 14px 16px;
+    text-align: right;
+  }
+  .address-text {
+    color: #333;
+    font-size: 14px;
+    line-height: 1.7;
+  }
+  .maps-btn {
+    display: inline-block;
+    margin-top: 14px;
+    background: #0d3b66;
+    color: #fff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 700;
+    padding: 10px 22px;
+    border-radius: 30px;
+    box-shadow: 0 4px 10px rgba(13,59,102,0.25);
+  }
+</style>
+</head>
+<body>
+<div class="card">
+  <img class="logo" src="logo.jpeg" alt="صيدلية د. فاطمة">
+  <div class="pharmacy-name">صيدلية د. فاطمة</div>
+  <div class="slogan">معاً لصحة أفضل</div>
+
+  <div class="contact-list">
+    <a href="https://wa.me/201039393309?text=%D8%A7%D9%84%D8%B3%D9%8E%D9%91%D9%84%D9%8E%D8%A7%D9%85%D9%8F%20%D8%B9%D9%8E%D9%84%D9%8E%D9%8A%D9%92%D9%83%D9%8F%D9%85%D9%92%20%D9%88%D9%8E%D8%B1%D9%8E%D8%AD%D9%92%D9%85%D9%8E%D8%A9%D9%8F%20%D8%A7%D9%84%D9%84%D9%8E%D9%91%D9%87%D9%90%20%D9%88%D9%8E%D8%A8%D9%8E%D8%B1%D9%8E%D9%83%D9%8E%D8%A7%D8%AA%D9%8F%D9%87%D9%8F%20%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9%20%D8%AF.%20%D9%81%D8%A7%D8%B7%D9%85%D8%A9%20%D9%86%D9%8F%D8%B1%D9%8E%D8%AD%D9%90%D9%91%D8%A8%D9%8F%20%D8%A8%D9%90%D9%83%D9%8F%D9%85%D9%92%20%20%D9%85%D8%B9%20%D8%AD%D8%B6%D8%B1%D8%AA%D9%83%20%D8%AF%D9%83%D8%AA%D9%88%D8%B1%3A%20" class="contact-row">
+      <span class="icon-circle wa-circle">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="white"><path d="M17.6 6.3A8.9 8.9 0 0 0 12 4a9 9 0 0 0-7.9 13.3L3 21l3.8-1a9 9 0 0 0 5.2 1.6h0a9 9 0 0 0 9-9 8.9 8.9 0 0 0-3.4-6.3zM12 19.9a7.5 7.5 0 0 1-3.8-1l-.3-.2-2.8.7.8-2.7-.2-.3A7.5 7.5 0 1 1 19.5 12a7.5 7.5 0 0 1-7.5 7.9zm4.1-5.6c-.2-.1-1.3-.6-1.5-.7s-.4-.1-.5.1-.6.7-.7.9-.3.2-.5.1a6.1 6.1 0 0 1-1.8-1.1 6.8 6.8 0 0 1-1.3-1.6c-.1-.2 0-.4.1-.5l.4-.4a1.9 1.9 0 0 0 .2-.4.4.4 0 0 0 0-.4c-.1-.1-.5-1.3-.7-1.7s-.4-.4-.5-.4h-.5a.9.9 0 0 0-.6.3 2.7 2.7 0 0 0-.8 2 4.7 4.7 0 0 0 1 2.5 10.6 10.6 0 0 0 4.1 3.6c.6.2 1 .4 1.4.5a3.4 3.4 0 0 0 1.5.1 2.5 2.5 0 0 0 1.6-1.1 1.9 1.9 0 0 0 .1-1.1c-.1-.1-.2-.1-.4-.2z"/></svg>
+      </span>
+      <span class="contact-text">01039393309</span>
+    </a>
+
+    <a href="https://wa.me/201119722293?text=%D8%A7%D9%84%D8%B3%D9%8E%D9%91%D9%84%D9%8E%D8%A7%D9%85%D9%8F%20%D8%B9%D9%8E%D9%84%D9%8E%D9%8A%D9%92%D9%83%D9%8F%D9%85%D9%92%20%D9%88%D9%8E%D8%B1%D9%8E%D8%AD%D9%92%D9%85%D9%8E%D8%A9%D9%8F%20%D8%A7%D9%84%D9%84%D9%8E%D9%91%D9%87%D9%90%20%D9%88%D9%8E%D8%A8%D9%8E%D8%B1%D9%8E%D9%83%D9%8E%D8%A7%D8%AA%D9%8F%D9%87%D9%8F%20%D8%B5%D9%8A%D8%AF%D9%84%D9%8A%D8%A9%20%D8%AF.%20%D9%81%D8%A7%D8%B7%D9%85%D8%A9%20%D9%86%D9%8F%D8%B1%D9%8E%D8%AD%D9%90%D9%91%D8%A8%D9%8F%20%D8%A8%D9%90%D9%83%D9%8F%D9%85%D9%92%20%20%D9%85%D8%B9%20%D8%AD%D8%B6%D8%B1%D8%AA%D9%83%20%D8%AF%D9%83%D8%AA%D9%88%D8%B1%3A%20" class="contact-row">
+      <span class="icon-circle wa-circle">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="white"><path d="M17.6 6.3A8.9 8.9 0 0 0 12 4a9 9 0 0 0-7.9 13.3L3 21l3.8-1a9 9 0 0 0 5.2 1.6h0a9 9 0 0 0 9-9 8.9 8.9 0 0 0-3.4-6.3zM12 19.9a7.5 7.5 0 0 1-3.8-1l-.3-.2-2.8.7.8-2.7-.2-.3A7.5 7.5 0 1 1 19.5 12a7.5 7.5 0 0 1-7.5 7.9zm4.1-5.6c-.2-.1-1.3-.6-1.5-.7s-.4-.1-.5.1-.6.7-.7.9-.3.2-.5.1a6.1 6.1 0 0 1-1.8-1.1 6.8 6.8 0 0 1-1.3-1.6c-.1-.2 0-.4.1-.5l.4-.4a1.9 1.9 0 0 0 .2-.4.4.4 0 0 0 0-.4c-.1-.1-.5-1.3-.7-1.7s-.4-.4-.5-.4h-.5a.9.9 0 0 0-.6.3 2.7 2.7 0 0 0-.8 2 4.7 4.7 0 0 0 1 2.5 10.6 10.6 0 0 0 4.1 3.6c.6.2 1 .4 1.4.5a3.4 3.4 0 0 0 1.5.1 2.5 2.5 0 0 0 1.6-1.1 1.9 1.9 0 0 0 .1-1.1c-.1-.1-.2-.1-.4-.2z"/></svg>
+      </span>
+      <span class="contact-text">01119722293</span>
+    </a>
+
+    <a href="tel:0238370074" class="contact-row">
+      <span class="icon-circle phone-circle">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="white"><path d="M6.6 10.8c1.4 2.8 3.8 5.1 6.6 6.6l2.2-2.2c.3-.3.7-.4 1-.2 1.1.4 2.3.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.6 21 3 13.4 3 4c0-.6.4-1 1-1h3.5c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1z"/></svg>
+      </span>
+      <span class="contact-text">0238370074</span>
+    </a>
+  </div>
+
+  <div class="address-block">
+    <span class="icon-circle pin-circle">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="white"><path d="M12 2C7.6 2 4 5.6 4 10c0 5.4 7 12 8 12s8-6.6 8-12c0-4.4-3.6-8-8-8zm0 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6z"/></svg>
+    </span>
+    <span class="address-text">الحي الأول، شارع الشهداء، مجاورة أولى، عمارة 128 - خلف الأرنب الجائع</span>
+  </div>
+
+  <a href="https://maps.app.goo.gl/7JJSoxgffpk4paQD7?g_st=iw" class="maps-btn" target="_blank">📍 افتح الموقع على خرائط جوجل</a>
+</div>
+</body>
+</html>
